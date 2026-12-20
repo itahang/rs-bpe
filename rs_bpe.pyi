@@ -1,3 +1,0 @@
-def train_bpe(
-    words: list[tuple[list[int], int]], num_merges: int
-) -> tuple[dict[int, list[int]], list[tuple[int, int]]]: ...
