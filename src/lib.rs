@@ -1,7 +1,7 @@
 use pyo3::prelude::*;
 
 #[pymodule]
-mod rs_bpe {
+mod _core {
     use pyo3::prelude::*;
     use std::collections::{HashMap, HashSet};
 
